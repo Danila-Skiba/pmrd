@@ -11,6 +11,13 @@ catboost==1.2.10
 optuna==5.1.0
 shap==0.54.1
 
+# Lab 4
+torch==2.8.0
+umap-learn==0.6.0
+gensim==4.4.0
+transformers==5.27.1
+sentence-transformers==6.3.0
+
 # Visualization
 matplotlib>=3.7.0
 seaborn>=0.12.0
